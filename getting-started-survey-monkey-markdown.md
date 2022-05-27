@@ -47,3 +47,7 @@ Throughout the next sections, we'll add five questions to our survey.
 ## Survey question two: What is your email address?
 
 **Learning Objective:** In this section we'll learn about using validation to help us get the right kind of information. 
+
+In the text box next to Q2, type "What is your email address?" and press the tab key. Confirm that the question type is now Single Textbox. If it is not, select Single Textbox from the list in the drop-down. Click Options from the menu above your question and check the box labeled Validate Answer for a Specific Format. Find the drop-down menu labeled Answer should be... and select an email address.  The text box below this contains the text: "The comment you entered is in an invalid format." Replace the text with: "Please enter a valid email address." and click Next Question.  
+
+
