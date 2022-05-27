@@ -23,7 +23,7 @@ The first page you see is your Dashboard.
 1. From your dashboard, click the **Create Survey** button.
 2. Click the **Start from Scratch** button.
 3. Name your survey "Customer Feedback Survey".
-4. Leave the other boxes empty and click **Create Survey**.
+4. Leave the boxes labeled *Survey category" and "My questions are already written" empty, and click **Create Survey**.
 
 ![Create Survey screen. Name your survey "Customer Feedback Survey"](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220527-surveymonkey-name-your-survey.png)
 
