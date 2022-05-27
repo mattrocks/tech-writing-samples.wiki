@@ -1,1 +1,1 @@
-_Disclaimer: This document was created as an academic exercise and is provided as-is. It may no longer align with the current product and is not intended to replace official product documentation._
+_Disclaimer: Documents hosted here were created as an academic exercise and are provided as-is. They may no longer align with the current product and are not intended to replace official product documentation._
