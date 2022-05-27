@@ -20,9 +20,20 @@ If you have not yet created your account, please visit [SurveyMonkey](https://ww
 
 Begin by logging into your SurveyMonkey account.
 The first page you see is your Dashboard.
-1. Click the **Create Survey** button in the upper right corner of the page.
+1. From your dashboard, click the **Create Survey** button.
 2. Click the **Start from Scratch** button.
 3. Name your survey "Customer Feedback Survey".
 4. Leave the other boxes empty and click **Create Survey**.
 
+![Create Survey screen. Name your survey "Customer Feedback Survey"](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220527-surveymonkey-name-your-survey.png)
+
 Throughout the next sections, we'll add five questions to our survey.
+
+## Survey question one: What is your name?
+
+**Learning Objective:** In this section we'll create our first survey question. We'll learn about question types and use a *Single Textbox* question type to ask for our customer's name.
+
+TIP: Each survey question has a drop-down menu for selecting a question type.
+In your survey, you may want someone to answer by selecting from a list of choices or you may want to give them room to type a long response.
+SurveyMonkey automatically selects a  question type based on your survey question.
+You can change the question type by selecting from the drop-down menu.
