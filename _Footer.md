@@ -1,1 +1,1 @@
-_Disclaimer: Documents hosted here were created as an academic exercise and are provided as-is. They may no longer align with the current product and are not intended to replace official product documentation._
+_Disclaimer: Documents hosted in this repository may no longer align with the current product and are not intended to replace official product documentation._
