@@ -1,18 +1,26 @@
 # Constructeur Front Rack Mounting Instructions
 
-Thank you for your order of a _Velo Orange Constructeur Front Rack_.
+Thank you for your order of a Velo Orange _Constructeur Front Rack_.
 Please read these instructions completely before you begin.
 
 ## Parts included
 
-* [Parts list]
+* M4 bolt (4)
+* M4 washer (4)
+* fork crown bolt (1)
+* M5 nut (1)
+* M5 washer (1)
+* M4 nylock nut (2)
+
+NOTE: Depending on your bicycle frame and mounting options, you may need to supply additional hardware.
+
 
 ## Tools needed
 
-* 1 six mm (1/4 in) metal drill bit
-* 1 hacksaw
-* 1 metal file
-* 1 metal punch
+* six mm (1/4 in) metal drill bit
+* hacksaw
+* metal file
+* metal punch
 
 ## Important terms
 
@@ -24,10 +32,10 @@ tang:: Short metal strips projecting from Velo Orange rack.
 
 ## Part 1: Preparing to mount the front rack
 
-For best handling and appearance, mount the constructeur rack as low as possible, just above the fender.
+For best handling and appearance, mount the _Constructeur Front Rack_ as low as possible, just above the fender.
 
-1. Place the rack into position on the bike, leaving room for a leather washer between the *mounting bosses* of the rack and the fender of the bike.
-2. Check that the rack is level. Mark the position of the *dropout eyelets* on the rack’s *tangs* (the half-inch strips at the lower end of the rack) where the mounting holes will be drilled. On a 700c bike, this will be about two-thirds the way down the tang.
+1. Place the rack into position on the bike, leaving room for a leather washer between the mounting bosses of the rack and the fender of the bike.
+2. Check that the rack is level. Mark the position of the dropout eyelets on the rack’s tangs (the half-inch strips at the lower end of the rack) where the mounting holes will be drilled. On a 700c bike, this will be about two-thirds the way down the tang.
 
 ## Part 2: Drilling and cutting the lower tangs
 
@@ -47,7 +55,7 @@ Repeat the steps below for both lower tangs.
 
 ## Part 3: Mounting the rear tang
 
-The tang on the rear of the rack is best attached to the fender boss under the *fork crown*. For bikes without a fender boss, see the note below.
+The tang on the rear of the rack is best attached to the fender boss under the fork crown. For bikes without a fender boss, see the note below.
 
 1. Bend the rear tang down and back to fit between the fender of the bike and the fork crown.
 2. Check that the rack is level. Mark and drill the rear tang.
@@ -59,19 +67,16 @@ For caliper brakes, thread the brake bolt through the front of the fork crown, t
 
 ## Part 4: Mounting the rack to a metal fender
 
-Attach the constructeur front rack to the fender to strengthen the fender and prevent it from rattling.
+Attach the _Constructeur Front Rack_ to the fender to strengthen the fender and prevent it from rattling.
 
-### Before attaching the fender struts
+You may attach the fender struts in one of three ways:
 
-Decide which of the following options you will use to attach the fender struts:
-
-* To the same eyelet as the rack by using a slightly longer machine screw
-* To a second eyelet, if the bike has two sets
-* To a second hole to be drilled in the rear tang of the rack for the fender strut bolts
+* To the same eyelet as the rack by using a slightly longer machine screw.
+* To a second eyelet, if the bike has two sets.
+* To a second hole to be drilled in the rear tang of the rack for the fender strut bolts.
 
 NOTE: Having the fenders attached will make mounting them to the rack easier.
 
-### Attach the fender struts
 
 1. Loosely mount the rack at the eyelets. Check that the rack is level and mark the position of the hole for the screw that will secure the rack to the fender.
 2. Remove the fender and wheel.
@@ -81,5 +86,5 @@ NOTE: Having the fenders attached will make mounting them to the rack easier.
 
 ## Congratulations
 
-You’ve completed the mounting of your new Constructeur Front Rack. 
+You’ve completed the mounting of your new Velo Orange _Constructeur Front Rack_. 
 For help or support, contact us: mailto:info@velo-orange.com[info@velo-orange.com].
