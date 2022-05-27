@@ -16,11 +16,11 @@ Please read these instructions completely before you begin.
 
 ## Important terms
 
-daruma:: Fits into a fork crown and attaches to brake bolt and allows for an additional fender mounting point.
+daruma:: Fits into a fork crown and attaches to the brake bolt to allow for an additional mounting point.
 dropout eyelet:: Small hole located near the slot in a frame or fork where the axle of the wheel is attached.
-fork crown:: Typically, the piece that connects the two blades of a bicycle holding the front wheel.
-mounting bosses:: [definition]
-tang:: [definition]
+fork crown:: Where the two blades of a bicycle frame that hold the front wheel connect.
+mounting bosses:: Small protrusions for mounting an object to a bicycle frame.
+tang:: Short metal strips projecting from Velo Orange rack.
 
 ## Part 1: Preparing to mount the front rack
 
@@ -79,5 +79,7 @@ NOTE: Having the fenders attached will make mounting them to the rack easier.
 4. Re-install the fender.
 5. Place a leather washer between the fender and rack, and insert the mounting screws (the short button head screws provided).
 
-Congratulations! You’ve completed the mounting of your new Constructeur Front Rack. 
+## Congratulations
+
+You’ve completed the mounting of your new Constructeur Front Rack. 
 For help or support, contact us: mailto:info@velo-orange.com[info@velo-orange.com].
