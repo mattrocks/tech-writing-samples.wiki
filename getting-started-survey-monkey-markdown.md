@@ -15,3 +15,13 @@ To complete this exercise, you will need:
 * A free SurveyMonkey account. 
 
 If you have not yet created your account, please visit [SurveyMonkey](https://www.google.com/url?q=https%3A%2F%2Fwww.surveymonkey.com%2Fuser%2Fsign-up%2F&sa=D&sntz=1&usg=AFQjCNFFErXHUleFE22pOuVjkePRLYMMSQ) and return to this step once you have completed your account registration.
+
+## Let's get started!
+
+Begin by logging into your SurveyMonkey account.
+The first page you see is your Dashboard.
+We will begin our exercise by clicking the **Create Survey** button in the upper right corner of the page.
+Next, click the **Start from Scratch** button.
+Name your survey "Customer Feedback Survey".
+Leave the other boxes empty and click **Create Survey**.
+In the next section, we'll add five questions to our survey.
