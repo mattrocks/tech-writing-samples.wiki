@@ -20,8 +20,9 @@ If you have not yet created your account, please visit [SurveyMonkey](https://ww
 
 Begin by logging into your SurveyMonkey account.
 The first page you see is your Dashboard.
-We will begin our exercise by clicking the **Create Survey** button in the upper right corner of the page.
-Next, click the **Start from Scratch** button.
-Name your survey "Customer Feedback Survey".
-Leave the other boxes empty and click **Create Survey**.
-In the next section, we'll add five questions to our survey.
+1. Click the **Create Survey** button in the upper right corner of the page.
+2. Click the **Start from Scratch** button.
+3. Name your survey "Customer Feedback Survey".
+4. Leave the other boxes empty and click **Create Survey**.
+
+Throughout the next sections, we'll add five questions to our survey.
