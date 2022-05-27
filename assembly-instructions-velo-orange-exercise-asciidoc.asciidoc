@@ -1,0 +1,83 @@
+# Constructeur Front Rack Mounting Instructions
+
+Thank you for your order of a _Velo Orange Constructeur Front Rack_.
+Please read these instructions completely before you begin.
+
+## Parts included
+
+* [Parts list]
+
+## Tools needed
+
+* 1 six mm (1/4 in) metal drill bit
+* 1 hacksaw
+* 1 metal file
+* 1 metal punch
+
+## Important terms
+
+daruma:: Fits into a fork crown and attaches to brake bolt and allows for an additional fender mounting point.
+dropout eyelet:: Small hole located near the slot in a frame or fork where the axle of the wheel is attached.
+fork crown:: Typically, the piece that connects the two blades of a bicycle holding the front wheel.
+mounting bosses:: [definition]
+tang:: [definition]
+
+## Part 1: Preparing to mount the front rack
+
+For best handling and appearance, mount the constructeur rack as low as possible, just above the fender.
+
+1. Place the rack into position on the bike, leaving room for a leather washer between the *mounting bosses* of the rack and the fender of the bike.
+2. Check that the rack is level. Mark the position of the *dropout eyelets* on the rack’s *tangs* (the half-inch strips at the lower end of the rack) where the mounting holes will be drilled. On a 700c bike, this will be about two-thirds the way down the tang.
+
+## Part 2: Drilling and cutting the lower tangs
+
+Repeat the steps below for both lower tangs.
+
+1. Place the tang on a hard surface, such as an anvil or vice.
+2. Use a metal punch or hardened nail to make a starting indentation at the position where the dropout eyelets were marked.
+3. Drop a small amount of oil onto the indentation.
+4. Using a 6 mm metal drill bit, drill through the tang at the starting indentation.
+5. Smooth the rough edge of the tang with a metal file.
+
+### Installation tips:
+
+* Begin drilling at a slow to medium speed. Overheating will cause the drill bit to dull quickly. If the oil begins to smoke, stop the drill and add additional oil to the tang.
+* Place a small spacer, such as a nut or several washers, between the tang and dropout eyelet to prevent the rack from touching the paint on the fork.
+* Prevent rust by applying a small amount of heavy grease where the chrome rack has been cut or drilled, or use a cotton swab to apply a rust-proof paint, such as Rustoleum.
+
+## Part 3: Mounting the rear tang
+
+The tang on the rear of the rack is best attached to the fender boss under the *fork crown*. For bikes without a fender boss, see the note below.
+
+1. Bend the rear tang down and back to fit between the fender of the bike and the fork crown.
+2. Check that the rack is level. Mark and drill the rear tang.
+3. Cut off any excess and smooth the rough edge of the tang with a metal file.
+4. Bolt the rear tang between the fender of the bike and fork crown.
+
+NOTE: If the bike does not have a fender boss under the fork crown, the included fork crown daruma hardware provides an additional place to mount the rack strut. 
+For caliper brakes, thread the brake bolt through the front of the fork crown, through the daruma piece, then through the back of the fork crown. For cantilever brakes, use a bolt through the hole in the fork crown with the daruma.
+
+## Part 4: Mounting the rack to a metal fender
+
+Attach the constructeur front rack to the fender to strengthen the fender and prevent it from rattling.
+
+### Before attaching the fender struts
+
+Choose one of the following options for attaching the fender struts:
+
+* To the same eyelet as the rack by using a slightly longer machine screw
+* To a second eyelet, if the bike has two sets
+* To a second hole to be drilled in the rear tang of the rack for the fender strut bolts
+
+NOTE: Having the fenders attached will make mounting them to the rack easier.
+
+### Attach the fender struts
+
+1. Loosely mount the rack at the eyelets. Check that the rack is level and mark the position of the hole for the screw that will secure the rack to the fender.
+2. Remove the fender and wheel.
+3. Drill the hole in the fender.
+4. Re-install the fender.
+5. Place a leather washer between the fender and rack, and insert the mounting screws (the short button head screws provided).
+
+Congratulations! You’ve completed the mounting of your new Constructeur Front Rack. 
+For help or support, contact us: mailto:info@velo-orange.com[info@velo-orange.com].
