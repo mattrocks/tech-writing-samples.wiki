@@ -46,7 +46,7 @@ Great! Throughout the following sections, we'll add five questions to our survey
 
 ![Type "What is your name?" and click Next Question to continue.](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220527-survey-monkey-type-your-name.png)
 
-### 2. What is your email address?
+### Question two: What is your email address?
 
 **Learning Objective:** In this section we'll learn about using validation to help us get the right kind of information. 
 
@@ -54,7 +54,7 @@ In the text box next to Q2, type "What is your email address?" and press the tab
 
 
 
-### 3. What product did you purchase?
+### Question three: What product did you purchase?
 
 **Learning Objective:** In this section, we'll learn how to let your customer pick from a list of responses using the *Multiple choice* question type.
 
@@ -64,13 +64,13 @@ In the text box next to Q2, type "What is your email address?" and press the tab
 
 In the text box next to Q3, type "What product did you purchase?" and press the tab key. Confirm that the question type is now Multiple Choice. If it is not, select Multiple Choice from the drop-down list. For the first answer choice, type "Product A". For the second answer choice, type "Product B". Scroll to the bottom of the page and click Next Question. 
 
-### 4. When did you purchase our product?
+### Question four: When did you purchase our product?
 
 **Learning Objective:** In this section, we'll manually select the question type and ask our customer for the date of their purchase.
 
 In the text box next to Q4, type "When did you purchase our product?" and press the tab key. For this question, you will need to use the drop-down menu to select the correct question type. Select the Date\ Time question type. In Label 1 box, replace the existing text with the word "Date". In the Collect section, uncheck the box for Time Info. Then scroll to the bottom of the page and click Next Question.   
 
-### 5. With five stars meaning Most Likely, how likely are you to recommend our products to a friend?
+### Question five: How likely are you to recommend our products to a friend?
 
 **Learning Objective:** In this section, we'll add formatting to our survey question and introduce our last question type, the Star rating.
 
@@ -79,7 +79,7 @@ In the text box next to Q4, type "When did you purchase our product?" and press 
 
 In the text box next to Q5 type "With five stars meaning Most Likely, how likely are you to recommend our products to a friend? " In the upper right corner of the text box, click the ellipses ... to open the Advanced Editor. (If you don't see the option to open the editor window, make sure that your mouse cursor is in the text box where you typed your survey question.) Highlight and italicize the words "Most Likely" and click OK. Check to make sure that the question type is Star rating and then click Save.  
 
-## Send your finished survey to your customers
+## 3. Send your finished survey to your customers
 
 **Learning Objective:** In this section, we'll preview and test our survey and learn how to send the survey to our customers.
 
