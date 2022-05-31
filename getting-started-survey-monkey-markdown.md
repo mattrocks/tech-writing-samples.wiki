@@ -16,7 +16,7 @@ To complete this exercise, you will need:
 
 If you have not yet created your account, please visit [SurveyMonkey](https://www.google.com/url?q=https%3A%2F%2Fwww.surveymonkey.com%2Fuser%2Fsign-up%2F&sa=D&sntz=1&usg=AFQjCNFFErXHUleFE22pOuVjkePRLYMMSQ) and return to this step once you have completed your account registration.
 
-## Let's get started!
+## 1. Create a new survey
 
 Begin by logging into your SurveyMonkey account.
 The first page you see is your Dashboard.
@@ -27,9 +27,11 @@ The first page you see is your Dashboard.
 
 ![Create Survey screen. Name your survey "Customer Feedback Survey"](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220527-surveymonkey-name-your-survey.png)
 
-Throughout the next sections, we'll add five questions to our survey.
+Great! Throughout the following sections, we'll add five questions to our survey.
 
-## Survey question one: What is your name?
+## 2. Add questions to your survey
+
+### Question one: What is your name?
 
 **Learning Objective:** In this section we'll create our first survey question. We'll learn about question types and use a *Single Textbox* question type to ask for our customer's name.
 
@@ -44,10 +46,48 @@ Throughout the next sections, we'll add five questions to our survey.
 
 ![Type "What is your name?" and click Next Question to continue.](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220527-survey-monkey-type-your-name.png)
 
-## Survey question two: What is your email address?
+### 2. What is your email address?
 
 **Learning Objective:** In this section we'll learn about using validation to help us get the right kind of information. 
 
 In the text box next to Q2, type "What is your email address?" and press the tab key. Confirm that the question type is now Single Textbox. If it is not, select Single Textbox from the list in the drop-down. Click Options from the menu above your question and check the box labeled Validate Answer for a Specific Format. Find the drop-down menu labeled Answer should be... and select an email address.  The text box below this contains the text: "The comment you entered is in an invalid format." Replace the text with: "Please enter a valid email address." and click Next Question.  
+
+
+
+### 3. What product did you purchase?
+
+**Learning Objective:** In this section, we'll learn how to let your customer pick from a list of responses using the *Multiple choice* question type.
+
+> Tip: SurveyMonkey offers many features we won't use in this exercise.
+> You can experiment on your own to make your survey more effective.
+> Look for the small question mark `?` icons to learn more about these features.
+
+In the text box next to Q3, type "What product did you purchase?" and press the tab key. Confirm that the question type is now Multiple Choice. If it is not, select Multiple Choice from the drop-down list. For the first answer choice, type "Product A". For the second answer choice, type "Product B". Scroll to the bottom of the page and click Next Question. 
+
+### 4. When did you purchase our product?
+
+**Learning Objective:** In this section, we'll manually select the question type and ask our customer for the date of their purchase.
+
+In the text box next to Q4, type "When did you purchase our product?" and press the tab key. For this question, you will need to use the drop-down menu to select the correct question type. Select the Date\ Time question type. In Label 1 box, replace the existing text with the word "Date". In the Collect section, uncheck the box for Time Info. Then scroll to the bottom of the page and click Next Question.   
+
+### 5. With five stars meaning Most Likely, how likely are you to recommend our products to a friend?
+
+**Learning Objective:** In this section, we'll add formatting to our survey question and introduce our last question type, the Star rating.
+
+> Tip: Many SurveyMonkey text boxes allow you to format your text.
+> You can even add pictures or hyperlinks to make your survey more effective.
+
+In the text box next to Q5 type "With five stars meaning Most Likely, how likely are you to recommend our products to a friend? " In the upper right corner of the text box, click the ellipses ... to open the Advanced Editor. (If you don't see the option to open the editor window, make sure that your mouse cursor is in the text box where you typed your survey question.) Highlight and italicize the words "Most Likely" and click OK. Check to make sure that the question type is Star rating and then click Save.  
+
+## Send your finished survey to your customers
+
+**Learning Objective:** In this section, we'll preview and test our survey and learn how to send the survey to our customers.
+
+> Tip: In survey question three, we asked our customer if they purchased Product A or Product B.
+> You can practice editing your survey by using your own company products.  
+
+You've created all five questions for your survey. You'll want to review your survey for spelling and other mistakes, and test it to make sure everything works. Click the Next button in the upper right of the page to go to the Preview and Score page. On this page, your survey looks just like it would to someone who is taking it. If you need to make any changes, click Design Survey from the menu at the top of the preview window. If everything looks good, click the Next button in the upper right corner.
+
+Now that we've tested our survey and everything looks good, we can send it to our customers. For the final step, you'll create a link to our survey that we can copy and paste into an email. To do this, find the Send Quickly column on the left side of the page and click Web Link. SurveyMonkey has now created a unique web address for you to send to your customers. Congratulations on creating your first SurveyMonkey survey! 
 
 
