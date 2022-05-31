@@ -52,7 +52,7 @@ Great! Throughout the following sections, we'll add five questions to our survey
 
 In the text box next to Q2, type "What is your email address?" and press the tab key. Confirm that the question type is now Single Textbox. If it is not, select Single Textbox from the list in the drop-down. Click Options from the menu above your question and check the box labeled Validate Answer for a Specific Format. Find the drop-down menu labeled Answer should be... and select an email address.  The text box below this contains the text: "The comment you entered is in an invalid format." Replace the text with: "Please enter a valid email address." and click Next Question.  
 
-
+![ ](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220527-survey-monkey-validate-your-customer-response.png)
 
 ### Question three: What product did you purchase?
 
@@ -64,11 +64,15 @@ In the text box next to Q2, type "What is your email address?" and press the tab
 
 In the text box next to Q3, type "What product did you purchase?" and press the tab key. Confirm that the question type is now Multiple Choice. If it is not, select Multiple Choice from the drop-down list. For the first answer choice, type "Product A". For the second answer choice, type "Product B". Scroll to the bottom of the page and click Next Question. 
 
+![ ](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220531-survey-monkey-add-your-products.png)
+
 ### Question four: When did you purchase our product?
 
 **Learning Objective:** In this section, we'll manually select the question type and ask our customer for the date of their purchase.
 
 In the text box next to Q4, type "When did you purchase our product?" and press the tab key. For this question, you will need to use the drop-down menu to select the correct question type. Select the Date\ Time question type. In Label 1 box, replace the existing text with the word "Date". In the Collect section, uncheck the box for Time Info. Then scroll to the bottom of the page and click Next Question.   
+
+![ ](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220531-survey-monkey-select-date-time.png)
 
 ### Question five: How likely are you to recommend our products to a friend?
 
@@ -78,6 +82,8 @@ In the text box next to Q4, type "When did you purchase our product?" and press 
 > You can even add pictures or hyperlinks to make your survey more effective.
 
 In the text box next to Q5 type "With five stars meaning Most Likely, how likely are you to recommend our products to a friend? " In the upper right corner of the text box, click the ellipses ... to open the Advanced Editor. (If you don't see the option to open the editor window, make sure that your mouse cursor is in the text box where you typed your survey question.) Highlight and italicize the words "Most Likely" and click OK. Check to make sure that the question type is Star rating and then click Save.  
+
+![ ](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220531-survey-monkey-open-in-advanced-editor.png)
 
 ## 3. Send your finished survey to your customers
 
