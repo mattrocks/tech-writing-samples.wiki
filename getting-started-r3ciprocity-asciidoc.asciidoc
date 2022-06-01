@@ -1,0 +1,127 @@
+= Get Started with R3ciprocity
+:toc: auto
+
+// Author Name: <matt@mattmurphy.rocks>
+// v1.2, 2021-09-30
+// Metadata:
+:description:
+:keywords:
+// Settings:
+:doctype: 
+:toc: right
+// Refs:
+:url-email: placeholder@email.com
+:url-my-documents: https://www.r3ciprocity.com/documents
+:url-my-payments: https://www.r3ciprocity.com/payment
+:url-my-reviews: https://www.r3ciprocity.com/reviews
+:url-my-profile: https://www.r3ciprocity.com/profile
+:url-welcome: https://www.r3ciprocity.com/documents?welcome=1
+:url-org: https://www.r3ciprocity.com
+:url-org-terms: https://www.r3ciprocity.com/site/terms
+// Snippets
+:org-name: R3ciprocity
+:org-url: R3ciprocity.com
+:fact-test-reviews-num: two
+
+
+[.lead]
+R3ciprocity.com is a sharing economy designed to help you become a better writer.
+As a R3ciprocity editor, you earn credits that you can use to have your own work edited.
+Do a good enough job and you can convert your credits to real money.
+R3ciprocity.com encourages people to help others by creating incentives for people to give back.
+
+'''
+
+== What is R3ciprocity
+
+{org-url} is more than a spelling and grammar checker, it's a social task-based platform where writers and editors help each other.
+No matter your skill level, you help someone improve their writing.
+The more people you help, the more credits you earn.
+
+=== How it works
+1. {url-my-documents}[Upload] your document, manuscript, or report. Use {org-name} credits to send it for review. We put it in a queue to be reviewed by one of your peers on the website.
+
+2. {url-my-reviews}[Request] a job from the editing queue. Once you receive a document, download it, make corrections, add comments or suggestions, and send it back.
+
+3. The owner receives the edited document and sees the corrections. They rate your reviewing ability and provide feedback on your editing.
+
+4. Use the credits you earned to have your work reviewed.
+
+You can also {url-my-profile}[purchase] credits.
+Do this to send your document for review or to boost your document ahead in the editing queue.
+
+
+
+
+
+== Get started
+
+Getting started with {org-url} is simple. Once you create your account, you can begin using {org-url} immediately.
+
+=== Create an account
+
+This section will show you how to create an account on  {org-url}.
+
+==== Register your account
+1. Navigate to {url-org}.
+2. Click the **Sign up** button near the top of the screen.
+3. On the registration form, click the **toggle switch** to indicate that you are over the age of 13.
+4. Click the **toggle switch** to indicate that you have read and accepted {org-name}'s {url-org-terms}[terms and conditions].
+
+[TIP]
+=====
+You can also register using a social media account by clicking one of the social media icons on the registration form.
+=====
+
+[start=5]
+5. [Optional] Create a {org-name} username.
+6. Enter the email address and password you will use to log in to your {org-name} account.
+7. [Optional] Enter a short bio description.
+8. [Optional] Click the **Browse** button to upload a profile picture.
+9. Click **Register** to complete the registration process.
+
+
+
+IMPORTANT: The {org-name} administrator will send an activation email to the address used to create the account.
+If you do not receive an email, please check your Spam or Junk folder before contacting support.
+
+==== Activate your account
+[start=10]
+10. Click the _activation link_ in the email to activate your {org-name} account.
+11. You may now log into {url-org}.
+
+
+=== Log in
+
+This section will show you how to log into your {platform-name} account.
+
+1. 1. Navigate to {url-org}.
+2. Click the **Login** button near the top of the screen.
+3. Enter the email address and password you used to create your {org-name} account.
+4. Click **Log In** to finish logging into your account.
+
+[TIP]
+====
+If you forget your password, click the _Restore Password_ link on the login form.
+====
+
+
+== What's next?
+
+Now that you've successfully logged into your new account, you're ready to:
+
+* Upload your writing to your {url-my-documents}[My Documents] page to be reviewed by a {org-name} editor.
+* Purchase {org-name} credits from your {url-my-profile}[profile] page to use towards having your work reviewed. 
+* Request to become a {org-name} editor from your {url-my-reviews}[My Reviews] page and help others improve their writing.
+
+== Additional resources
+
+https://blog.r3ciprocity.com/r3ciprocity-com-is-built-by-a-community-of-writers-and-editors/[R3ciprocity.com is Built by a Community of Writers and Editors^]
+
+https://blog.r3ciprocity.com/how-does-r3ciprocity-work/[How Does R3ciprocity Work?^]
+
+https://blog.r3ciprocity.com/how-to-log-in-to-r3ciprocity-com-2019/[How To Log-In To R3ciprocity.com (2019)^]
+
+
+https://www.youtube.com/watch?v=-SEvBijThxY[r3ciprocity.com: Exploring The Profile Page Of An Online Proofreading Tool^]
+
