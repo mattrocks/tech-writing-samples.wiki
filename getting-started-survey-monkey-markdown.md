@@ -27,7 +27,9 @@ The first page you see is your Dashboard.
 
 ![Create Survey screen. Name your survey "Customer Feedback Survey"](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220527-surveymonkey-name-your-survey.png)
 
-Great! Next we'll add five questions to our survey. Once we're done, you can add additional questions or customize your survey to match your company or brand.
+Great!
+Next, we'll add five questions to our survey.
+Once we're done, you can add additional questions or customize your survey to match your company or brand.
 
 ## 2. Add questions to your survey
 
@@ -46,7 +48,8 @@ Great! Next we'll add five questions to our survey. Once we're done, you can add
 
 ![Type "What is your name?" and click Next Question to continue.](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220527-survey-monkey-type-your-name.png)
 
-You've created the first question in your survey. Next, we'll ask the customer for their email address.
+You've created the first question in your survey.
+Next, we'll ask the customer for their email address.
 
 ### Question two: What is your email address?
 
@@ -61,7 +64,8 @@ You've created the first question in your survey. Next, we'll ask the customer f
 
 ![ ](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220527-survey-monkey-validate-your-customer-response.png)
 
-Survey Monkey will now check that customer has entered their email address in the correct format (e.g. you@yourname.com). If necessary, Survey Monkey will prompt the customer to correct their entry before continuing.
+Survey Monkey will now check that customer has entered their email address in the correct format (e.g. you@yourname.com).
+If necessary, Survey Monkey will prompt the customer to correct their entry before continuing.
 
 ### Question three: What product did you purchase?
 
@@ -78,7 +82,8 @@ Survey Monkey will now check that customer has entered their email address in th
 
 ![ ](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220531-survey-monkey-add-your-products.png)
 
-You've added a multiple choice question to your survey. Next, we'll learn how to work with dates.
+You've added a multiple-choice question to your survey.
+Next, we'll learn how to work with dates.
 
 ### Question four: When did you purchase our product?
 
@@ -92,7 +97,8 @@ You've added a multiple choice question to your survey. Next, we'll learn how to
 
 ![ ](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220531-survey-monkey-select-date-time.png)
 
-You now know how to collect information about dates and times. Next, we'll use a star rating to collect information about our customer's overall satisfaction with our product.
+You now know how to collect information about dates and times.
+Next, we'll use a star rating to collect information about our customer's overall satisfaction with our product.
 
 ### Question five: How likely are you to recommend our products to a friend?
 
@@ -110,6 +116,8 @@ You now know how to collect information about dates and times. Next, we'll use a
 
 ![ ](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220531-survey-monkey-open-in-advanced-editor.png)
 
+Congratulations! You've created a five-question customer satisfaction survey. Let's view your finished survey and send it to your customers!
+
 ## 3. Send your finished survey to your customers
 
 **Learning Objective:** In this section, we'll preview and test our survey and learn how to send the survey to our customers.
@@ -117,8 +125,25 @@ You now know how to collect information about dates and times. Next, we'll use a
 > Tip: In survey question three, we asked our customer if they purchased Product A or Product B.
 > You can practice editing your survey by using your own company products.  
 
-You've created all five questions for your survey. You'll want to review your survey for spelling and other mistakes, and test it to make sure everything works. Click the Next button in the upper right of the page to go to the Preview and Score page. On this page, your survey looks just like it would to someone who is taking it. If you need to make any changes, click Design Survey from the menu at the top of the preview window. If everything looks good, click the Next button in the upper right corner.
+### Preview your survey
 
-Now that we've tested our survey and everything looks good, we can send it to our customers. For the final step, you'll create a link to our survey that we can copy and paste into an email. To do this, find the Send Quickly column on the left side of the page and click Web Link. SurveyMonkey has now created a unique web address for you to send to your customers. Congratulations on creating your first SurveyMonkey survey! 
+You've created all five questions for your survey.
+You'll want to review your survey for spelling and other mistakes and test it to make sure everything works. 
+
+1. Click the Next button in the upper right of the page to go to the Preview and Score page.
+2. On this page, your survey looks just like it would to someone who is taking it. If you need to make changes, click Design Survey from the menu at the top of the preview window.
+3. If everything looks good, click the Next button in the upper right corner.
+
+### Send your survey
+
+Now that we've tested our survey and everything looks good, we can send it to our customers.
+For the final step, you'll create a link to your survey that you can copy and paste into an email or social media post.
+
+1. Find the Send Quickly column on the left side of the page.
+2. Click Web Link. 
+
+That's it!
+SurveyMonkey has now created a unique web address for you to send to your customers.
+Congratulations on creating your first SurveyMonkey survey! 
 
 
