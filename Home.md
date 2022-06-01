@@ -9,4 +9,7 @@ Welcome to Matt's wiki portfolio to technical writing samples.
 | [getting started survey monkey markdown](https://github.com/mattrocks/tech-writing-samples/wiki/getting-started-survey-monkey-markdown) | getting started | exercise to begin using a popular web application | markdown |
 
 
+For inquiries contact me via [email](mailto:matt@mattmurphy.rocks) or connect with me on [LinkedIn](https://www.linkedin.com/in/matthewmurphy/).
+
+
 
