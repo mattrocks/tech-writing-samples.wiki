@@ -1,4 +1,4 @@
-# Creating a customer feedback survey in Survey Monkey
+# Creating a customer feedback survey in SurveyMonkey
 
 SurveyMonkey is an online tool for creating free customizable surveys.
 This exercise will get you started using SurveyMonkey.
@@ -14,7 +14,7 @@ To complete this exercise, you will need:
 * A connection to the internet.
 * A free SurveyMonkey account. 
 
-If you have not yet created your account, please visit [SurveyMonkey](https://www.google.com/url?q=https%3A%2F%2Fwww.surveymonkey.com%2Fuser%2Fsign-up%2F&sa=D&sntz=1&usg=AFQjCNFFErXHUleFE22pOuVjkePRLYMMSQ) and return to this step once you have completed your account registration.
+> IMPORTANT: If you have not yet created your account, please visit [SurveyMonkey](https://www.google.com/url?q=https%3A%2F%2Fwww.surveymonkey.com%2Fuser%2Fsign-up%2F&sa=D&sntz=1&usg=AFQjCNFFErXHUleFE22pOuVjkePRLYMMSQ) and return to this step once you have completed your account registration.
 
 ## 1. Create a new survey
 
@@ -44,7 +44,7 @@ Once we're done, you can add additional questions or customize your survey to ma
 
 1. In the text box, labeled **Q1**, type "What is your name?" and press the `tab` key.
 2. Confirm that the question type is now *Single Textbox*. If it is not, select *Single Textbox* from the list in the drop-down.
-3. Click the Next Question box to continue.
+3. Click **Next Question** to continue.
 
 ![Type "What is your name?" and click Next Question to continue.](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220527-survey-monkey-type-your-name.png)
 
@@ -56,16 +56,16 @@ Next, we'll ask the customer for their email address.
 **Learning Objective:** In this section we'll learn about using validation to make sure the information we get is useable. 
 
 1. In the text box labeled **Q2**, type "What is your email address?"
-2. Click Options from the menu above your question.
-3. Check the box labeled Validate Answer for a Specific Format.
+2. Click **Options** from the menu above your question.
+3. Check the box labeled *Validate Answer for a Specific Format*.
 4. From the drop-down menu labeled **Answer should be...**, select an *email address*.
 5. Replace the text "The comment you entered is in an invalid format." with "Please enter a valid email address."
 6. Click **Next Question**.  
 
 ![ ](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220527-survey-monkey-validate-your-customer-response.png)
 
-Survey Monkey will now check that customer has entered their email address in the correct format (e.g. you@yourname.com).
-If necessary, Survey Monkey will prompt the customer to correct their entry before continuing.
+SurveyMonkey will now check that customer has entered their email address in the correct format (e.g. you@yourname.com).
+If necessary, SurveyMonkey will prompt the customer to correct their entry before continuing.
 
 ### Question three: What product did you purchase?
 
@@ -75,10 +75,10 @@ If necessary, Survey Monkey will prompt the customer to correct their entry befo
 > You can experiment on your own to make your survey more effective.
 > Look for the small question mark `?` icons to learn more about these features.
 
-1. In the text box labeled Q3, type "What product did you purchase?" 
+1. In the text box labeled **Q3**, type "What product did you purchase?" 
 2. For the first answer choice, type "Product A".
 3. For the second answer choice, type "Product B".
-4. Scroll to the bottom of the page and click Next Question. 
+4. Scroll to the bottom of the page and click **Next Question**. 
 
 ![ ](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220531-survey-monkey-add-your-products.png)
 
@@ -89,11 +89,11 @@ Next, we'll learn how to work with dates.
 
 **Learning Objective:** In this section, we'll manually select the question type and ask our customer for the date of their purchase.
 
-1. In the text box labeled Q4, type "When did you purchase our product?"
-2. Using the drop-down menu, select the Date\ Time question type.
-3. In Label 1 box, replace the existing text with the word "Date".
-4. In the Collect section, uncheck the box for Time Info.
-5. Scroll to the bottom of the page and click Next Question.   
+1. In the text box labeled **Q4**, type "When did you purchase our product?"
+2. Using the drop-down menu, select the *Date\ Time* question type.
+3. In **Label 1** box, replace the existing text with the word "Date".
+4. In the **Collect** section, uncheck the box for *Time Info*.
+5. Scroll to the bottom of the page and click **Next Question**.   
 
 ![ ](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220531-survey-monkey-select-date-time.png)
 
@@ -107,10 +107,10 @@ Next, we'll use a star rating to collect information about our customer's overal
 > Tip: Many SurveyMonkey text boxes allow you to format your text.
 > You can even add pictures or hyperlinks to make your survey more effective.
 
-1. In the text box labeled Q5 type "With five stars meaning Most Likely, how likely are you to recommend our products to a friend?"
-2. Click the ellipses ... in the upper right corner of the text box to open the Advanced Editor.
-3. Highlight and italicize the words "Most Likely". Click OK.
-4. Check to make sure that the question type is Star rating and then click Save.  
+1. In the text box labeled **Q5** type "With five stars meaning Most Likely, how likely are you to recommend our products to a friend?"
+2. Click the ellipses `...` in the upper right corner of the text box to open the *Advanced Editor*.
+3. Highlight and italicize the words "Most Likely". Click **OK**.
+4. Check to make sure that the question type is *Star rating* and then click **Save**.  
 
 > NOTE: If you don't see the option to open the editor window, make sure that your mouse cursor is in the text box where you typed your survey question.
 
@@ -130,17 +130,17 @@ Congratulations! You've created a five-question customer satisfaction survey. Le
 You've created all five questions for your survey.
 You'll want to review your survey for spelling and other mistakes and test it to make sure everything works. 
 
-1. Click the Next button in the upper right of the page to go to the Preview and Score page.
-2. On this page, your survey looks just like it would to someone who is taking it. If you need to make changes, click Design Survey from the menu at the top of the preview window.
-3. If everything looks good, click the Next button in the upper right corner.
+1. Click **Next** in the upper right of the page to go to the *Preview and Score* page.
+2. On this page, your survey looks just like it would to your customer. If you need to make changes, click *Design Survey* from the menu at the top of the preview window.
+3. If everything looks good, click the **Next** button in the upper right corner.
 
 ### Send your survey
 
 Now that we've tested our survey and everything looks good, we can send it to our customers.
 For the final step, you'll create a link to your survey that you can copy and paste into an email or social media post.
 
-1. Find the Send Quickly column on the left side of the page.
-2. Click Web Link. 
+1. Find the *Send Quickly* column on the left side of the page.
+2. Click **Web Link**. 
 
 That's it!
 SurveyMonkey has now created a unique web address for you to send to your customers.
