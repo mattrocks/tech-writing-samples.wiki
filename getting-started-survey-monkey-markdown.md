@@ -116,7 +116,7 @@ Next, we'll use a star rating to collect information about our customer's overal
 
 ![ ](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220531-survey-monkey-open-in-advanced-editor.png)
 
-Congratulations! You've created a five-question customer satisfaction survey. Let's view your finished survey and send it to your customers!
+Excellent! You've created a five-question customer satisfaction survey. Let's view your finished survey and send it to your customers!
 
 ## 3. Send your finished survey to your customers
 
