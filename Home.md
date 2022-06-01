@@ -1,4 +1,4 @@
-Welcome to Matt's wiki portfolio to technical writing samples!
+Welcome to Matt's wiki portfolio to technical writing samples.
 
 
 
