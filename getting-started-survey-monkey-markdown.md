@@ -122,7 +122,7 @@ Congratulations! You've created a five-question customer satisfaction survey. Le
 
 **Learning Objective:** In this section, we'll preview and test our survey and learn how to send the survey to our customers.
 
-> Tip: In survey question three, we asked our customer if they purchased Product A or Product B.
+> TIP: In survey question three, we asked our customer if they purchased Product A or Product B.
 > You can practice editing your survey by using your own company products.  
 
 ### Preview your survey
