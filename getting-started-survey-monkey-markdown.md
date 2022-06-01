@@ -27,7 +27,7 @@ The first page you see is your Dashboard.
 
 ![Create Survey screen. Name your survey "Customer Feedback Survey"](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220527-surveymonkey-name-your-survey.png)
 
-Great! Throughout the following sections, we'll add five questions to our survey.
+Great! Next we'll add five questions to our survey. Once we're done, you can add additional questions or customize your survey to match your company or brand.
 
 ## 2. Add questions to your survey
 
@@ -46,13 +46,22 @@ Great! Throughout the following sections, we'll add five questions to our survey
 
 ![Type "What is your name?" and click Next Question to continue.](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220527-survey-monkey-type-your-name.png)
 
+You've created the first question in your survey. Next, we'll ask the customer for their email address.
+
 ### Question two: What is your email address?
 
-**Learning Objective:** In this section we'll learn about using validation to help us get the right kind of information. 
+**Learning Objective:** In this section we'll learn about using validation to make sure the information we get is useable. 
 
-In the text box next to Q2, type "What is your email address?" and press the tab key. Confirm that the question type is now Single Textbox. If it is not, select Single Textbox from the list in the drop-down. Click Options from the menu above your question and check the box labeled Validate Answer for a Specific Format. Find the drop-down menu labeled Answer should be... and select an email address.  The text box below this contains the text: "The comment you entered is in an invalid format." Replace the text with: "Please enter a valid email address." and click Next Question.  
+1. In the text box labeled **Q2**, type "What is your email address?"
+2. Click Options from the menu above your question.
+3. Check the box labeled Validate Answer for a Specific Format.
+4. From the drop-down menu labeled **Answer should be...**, select an *email address*.
+5. Replace the text "The comment you entered is in an invalid format." with "Please enter a valid email address."
+6. Click **Next Question**.  
 
 ![ ](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220527-survey-monkey-validate-your-customer-response.png)
+
+Survey Monkey will now check that customer has entered their email address in the correct format (e.g. you@yourname.com). If necessary, Survey Monkey will prompt the customer to correct their entry before continuing.
 
 ### Question three: What product did you purchase?
 
@@ -62,17 +71,28 @@ In the text box next to Q2, type "What is your email address?" and press the tab
 > You can experiment on your own to make your survey more effective.
 > Look for the small question mark `?` icons to learn more about these features.
 
-In the text box next to Q3, type "What product did you purchase?" and press the tab key. Confirm that the question type is now Multiple Choice. If it is not, select Multiple Choice from the drop-down list. For the first answer choice, type "Product A". For the second answer choice, type "Product B". Scroll to the bottom of the page and click Next Question. 
+1. In the text box labeled Q3, type "What product did you purchase?" 
+2. For the first answer choice, type "Product A".
+3. For the second answer choice, type "Product B".
+4. Scroll to the bottom of the page and click Next Question. 
 
 ![ ](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220531-survey-monkey-add-your-products.png)
+
+You've added a multiple choice question to your survey. Next, we'll learn how to work with dates.
 
 ### Question four: When did you purchase our product?
 
 **Learning Objective:** In this section, we'll manually select the question type and ask our customer for the date of their purchase.
 
-In the text box next to Q4, type "When did you purchase our product?" and press the tab key. For this question, you will need to use the drop-down menu to select the correct question type. Select the Date\ Time question type. In Label 1 box, replace the existing text with the word "Date". In the Collect section, uncheck the box for Time Info. Then scroll to the bottom of the page and click Next Question.   
+1. In the text box labeled Q4, type "When did you purchase our product?"
+2. Using the drop-down menu, select the Date\ Time question type.
+3. In Label 1 box, replace the existing text with the word "Date".
+4. In the Collect section, uncheck the box for Time Info.
+5. Scroll to the bottom of the page and click Next Question.   
 
 ![ ](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220531-survey-monkey-select-date-time.png)
+
+You now know how to collect information about dates and times. Next, we'll use a star rating to collect information about our customer's overall satisfaction with our product.
 
 ### Question five: How likely are you to recommend our products to a friend?
 
@@ -81,7 +101,12 @@ In the text box next to Q4, type "When did you purchase our product?" and press 
 > Tip: Many SurveyMonkey text boxes allow you to format your text.
 > You can even add pictures or hyperlinks to make your survey more effective.
 
-In the text box next to Q5 type "With five stars meaning Most Likely, how likely are you to recommend our products to a friend? " In the upper right corner of the text box, click the ellipses ... to open the Advanced Editor. (If you don't see the option to open the editor window, make sure that your mouse cursor is in the text box where you typed your survey question.) Highlight and italicize the words "Most Likely" and click OK. Check to make sure that the question type is Star rating and then click Save.  
+1. In the text box labeled Q5 type "With five stars meaning Most Likely, how likely are you to recommend our products to a friend?"
+2. Click the ellipses ... in the upper right corner of the text box to open the Advanced Editor.
+3. Highlight and italicize the words "Most Likely". Click OK.
+4. Check to make sure that the question type is Star rating and then click Save.  
+
+> NOTE: If you don't see the option to open the editor window, make sure that your mouse cursor is in the text box where you typed your survey question.
 
 ![ ](https://github.com/mattrocks/tech-writing-samples/blob/main/assets/20220531-survey-monkey-open-in-advanced-editor.png)
 
