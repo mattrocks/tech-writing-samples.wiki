@@ -1,6 +1,6 @@
 Welcome to Matt's wiki portfolio to technical writing samples.
 
-
+# Writing samples
 
 | Name | Type | Description | Markup Language |
 | --- | --- | --- | --- |
@@ -8,6 +8,14 @@ Welcome to Matt's wiki portfolio to technical writing samples.
 | [getting started r3ciprocity asciidoc](https://github.com/mattrocks/tech-writing-samples/wiki/getting-started-r3ciprocity-asciidoc) | getting started | quick start guide for a web application | asciidoc |
 | [learn survey monkey markdown](https://github.com/mattrocks/tech-writing-samples/wiki/learn-survey-monkey-markdown) | e-learning | exercise using a popular web application | markdown |
 
+# Professional development
+
+I am currently learning about:
+* API documentation
+* proposal writing
+
+
+# Contact
 
 For inquiries contact me via [email](mailto:matt@mattmurphy.rocks) or connect with me on [LinkedIn](https://www.linkedin.com/in/matthewmurphy/).
 
