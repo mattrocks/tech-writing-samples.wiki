@@ -7,6 +7,11 @@
 
 Section 508 Accessibility Guidance
 
+Based on the Microsoft Office 2016 Basic Authoring and Testing Guide provided by the Accessible Electronic Document Community of Practice (AED COP)
+
+June 2022
+
+
 == Document Formatting
 
 === 1. Is the name descriptive, is the file in .docx format, and is the file not protected?
@@ -51,6 +56,35 @@ Select “File tab>Save As”
 == Text Formatting
 
 === 2. Do document headings use the MS Word heading styles?
+
+==== How to test
+
+*Instruction:*
+Open the “Navigation pane (Ctrl+F)” and select the “Headings” tab.
+
+*Test A:*
+Do the headings in the “Navigation pane” mirror the headings you see in the document?
+If not, the document fails this test.
+
+*Test B:*
+Do the headings you see in the “Navigation pane” match the visual outline of your document (i.e. the same hierarchy)?
+If not, the document fails this test.
+
+==== How to author for accessibility
+
+Headings organize content and make finding information easier.
+Assistive technology cannot infer meaning if you just format the text (such as increased font size, bold, or underlined text).
+Heading styles create a structure that assistive technology can quickly access and aid document navigation based on the heading levels.
+Select “Home tab>Styles” (or “Ctrl+Alt+Shift+S” to open the “Styles pane”) and apply heading styles to the headings in your document.
+
+You can:
+
+* Select the heading style you want and then type your heading, or
+* Type your heading, place your cursor anywhere within the heading, and then select the heading style you want to use.
+
+If you have different heading levels (such as chapter, article, section, topic, etc.), then you must use a different style for each heading type. You can modify styles to create the look and feel you want in your document.
+
+
 
 === 3. Are lists formatted correctly?
 
