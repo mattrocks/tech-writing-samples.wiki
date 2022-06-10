@@ -46,10 +46,13 @@ If not, the document fails this test.
 
 ==== How to author for accessibility
 
-A descriptive filename that identifies the document or its purpose helps everyone (including people with disabilities) locate, open, and switch between documents. Unselected Accessibility options can limit or prevent users of assistive technology from reading or editing the document. If you must turn them off, ensure assistive technology users have permission to turn them on when they open the document.
+A descriptive filename that identifies the document or its purpose helps everyone (including people with disabilities) locate, open, and switch between documents.
 
-Select the document's filename.
+Unselected Accessibility options can limit or prevent users of assistive technology from reading or editing the document. If you must turn them off, ensure assistive technology users have permission to turn them on when they open the document.
 
+To add a descriptive filename:
+
+* Select the document's filename.
 * Delete the non-descriptive filename.
 * Type a descriptive filename.
 * Press +Enter+ to return to the document. 
