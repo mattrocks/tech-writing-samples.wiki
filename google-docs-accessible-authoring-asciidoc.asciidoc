@@ -30,7 +30,8 @@ If not, the document fails this test.
 Is the file in “Word Document (.docx)” format?
 If not, the document fails this test.
 
-*Instruction 2:*Select the “Review tab>Restrict Editing” and look to see if the “Stop Protection” button appears at the bottom of the “Restrict Editing” pane.
+*Instruction 2:*
+Select the “Review tab>Restrict Editing” and look to see if the “Stop Protection” button appears at the bottom of the “Restrict Editing” pane.
 If the “Restrict Editing” pane shows options 1, 2, and 3, then restricted editing is turned off.
 Document protections limit the ability to test for accessibility and can make portions or the entire document inaccessible.
 
