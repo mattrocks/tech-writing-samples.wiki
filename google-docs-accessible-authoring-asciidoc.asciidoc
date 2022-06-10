@@ -5,10 +5,6 @@
 :Revision:  v.20220609
 :TOC: auto
 
-
-
-'''
-
 == Forward
 
 Section 508 Accessibility Guidance
@@ -17,7 +13,6 @@ Based on the Microsoft Office 2016 Basic Authoring and Testing Guide provided by
 
 Revised: {Date}
 
-'''
 
 == Document Formatting
 
