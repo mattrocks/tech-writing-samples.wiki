@@ -1,4 +1,4 @@
-= Google Docs Basic Authoring and Testing Guide
+= Google Docs Basic Authoring and Testing Guide (WIP)
 :Author:    Matthew Murphy
 :Email:     matt@mattmurphy.rocks
 :Date:      2022-06-09
@@ -10,6 +10,42 @@ Section 508 Accessibility Guidance
 == Document Formatting
 
 === 1. Is the name descriptive, is the file in .docx format, and is the file not protected?
+
+==== How to test
+
+*Instruction 1:* 
+Look at the filename in Windows Explorer or the title bar in MS Word.
+An example of a non-descriptive file name is “Document1.”
+An example of a descriptive filename is “MSWord_Checklist.”
+The file must be in the “*.docx” format for accessibility testing to be possible.
+
+*Note:*
+If the file name extension is not displayed, open your documents folder in Windows Explorer, select “View” and enable the checkmark for “File name extensions.”
+
+*Test A:*
+Is the filename descriptive and does it identify the document or its purpose?
+If not, the document fails this test.
+
+*Test B:*
+Is the file in “Word Document (.docx)” format?
+If not, the document fails this test.
+
+*Instruction 2:*Select the “Review tab>Restrict Editing” and look to see if the “Stop Protection” button appears at the bottom of the “Restrict Editing” pane.
+If the “Restrict Editing” pane shows options 1, 2, and 3, then restricted editing is turned off.
+Document protections limit the ability to test for accessibility and can make portions or the entire document inaccessible.
+
+*Test C:*
+Does the “Restrict Editing” pane show options 1, 2, and 3?
+If not, the document fails this test.
+
+==== How to author for accessibility
+
+A descriptive filename that identifies the document or its purpose helps everyone (including people with disabilities) locate, open, and switch between documents. In addition, the document must be in a “.docx” format because these authoring and testing instructions will only work if the file is in the “.docx” file format. Document restrictions limit or prevent users of assistive technology from reading or editing the document. If you must use document restrictions, turn them off during testing and then ensure assistive technology users have access to the password.
+
+Select “File tab>Save As”
+
+* Save as type: “Word Document (*.docx)”.
+* Save the document with a descriptive filename.
 
 == Text Formatting
 
