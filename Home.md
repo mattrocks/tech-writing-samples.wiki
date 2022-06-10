@@ -1,12 +1,16 @@
-Welcome to Matt's wiki portfolio to technical writing samples.
+Welcome to Matt's wiki portfolio of technical writing and digital accessibility.
 
-# Writing samples
+# Technical writing
 
 | Name | Type | Description | Markup Language |
 | --- | --- | --- | --- |
 | [assembly instructions velo orange asciidoc](https://github.com/mattrocks/tech-writing-samples/wiki/assembly-instructions-velo-orange-asciidoc) | instructions | steps to install a physical product | asciidoc |
 | [getting started r3ciprocity asciidoc](https://github.com/mattrocks/tech-writing-samples/wiki/getting-started-r3ciprocity-asciidoc) | getting started | quick start guide for a web application | asciidoc |
 | [learn survey monkey markdown](https://github.com/mattrocks/tech-writing-samples/wiki/learn-survey-monkey-markdown) | e-learning | exercise using a popular web application | markdown |
+
+# Digital accessibility
+
+coming soon
 
 # Professional development
 
