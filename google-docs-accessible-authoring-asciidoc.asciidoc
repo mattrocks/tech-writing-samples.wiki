@@ -32,8 +32,8 @@ If not, the document fails this test.
 [NOTE]
 ===============================
 
-* An example of a non-descriptive file name is “Document1.”
 * An example of a descriptive filename is “Daily_Inventory_Checklist.”
+* An example of a non-descriptive file name is “Document1.”
 
 ===============================
 
