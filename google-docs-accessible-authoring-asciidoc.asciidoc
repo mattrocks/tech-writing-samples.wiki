@@ -52,10 +52,10 @@ Unselected Accessibility options can limit or prevent users of assistive technol
 
 To add a descriptive filename:
 
-* Select the document's filename.
-* Delete the non-descriptive filename.
-* Type a descriptive filename.
-* Press +Enter+ to return to the document. 
+1. Select the document's filename.
+2. Delete the non-descriptive filename.
+3. Type a descriptive filename.
+4. Press +Enter+ to return to the document. 
 
 == Text Formatting
 
