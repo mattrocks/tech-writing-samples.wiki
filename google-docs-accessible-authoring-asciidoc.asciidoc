@@ -5,12 +5,14 @@
 :Revision:  v.20220609
 :TOC: auto
 
+[.lead]
 Section 508 Accessibility Guidance
 
 Based on the Microsoft Office 2016 Basic Authoring and Testing Guide provided by the Accessible Electronic Document Community of Practice (AED COP)
 
 June 2022
 
+...
 
 == Document Formatting
 
