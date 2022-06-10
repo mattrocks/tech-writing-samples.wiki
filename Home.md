@@ -10,7 +10,9 @@ Welcome to Matt's wiki portfolio of technical writing and digital accessibility.
 
 # Digital accessibility
 
-Google Docs Basic Authoring and Testing Guide (WIP)
+[Google Docs Basic Authoring and Testing Guide (WIP)](https://github.com/mattrocks/tech-writing-samples/wiki/google-docs-accessible-authoring-asciidoc)
+
+* [Work in progress] Google Docs adaption of the *Microsoft Office 2016 Basic Authoring and Testing Guide* provided by the Accessible Electronic Document Community of Practice (AED COP) 
 
 # Professional development
 
