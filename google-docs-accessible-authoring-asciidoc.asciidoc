@@ -21,13 +21,12 @@ Revised: {Date}
 ==== How to test
 
 *Instruction 1:* 
-Look at the filename in Windows Explorer or the title bar in MS Word.
-An example of a non-descriptive file name is “Document1.”
-An example of a descriptive filename is “MSWord_Checklist.”
-The file must be in the “*.docx” format for accessibility testing to be possible.
+Look at the filename in the title bar in Google Docs.
 
-*Note:*
-If the file name extension is not displayed, open your documents folder in Windows Explorer, select “View” and enable the checkmark for “File name extensions.”
+* An example of a non-descriptive file name is “Document1.”
+* An example of a descriptive filename is “MSWord_Checklist.”
+
+TODO: add note regarding .docx file extension
 
 *Test A:*
 Is the filename descriptive and does it identify the document or its purpose?
