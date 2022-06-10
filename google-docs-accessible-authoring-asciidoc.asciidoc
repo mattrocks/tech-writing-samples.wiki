@@ -9,7 +9,7 @@
 
 Section 508 Accessibility Guidance
 
-Based on the Microsoft Office 2016 Basic Authoring and Testing Guide provided by the Accessible Electronic Document Community of Practice (AED COP)
+Based on the https://assets.section508.gov/files/MS%20Word%202016%20Basic%20Authoring%20and%20Testing%20Guide-AED%20COP.docx[Microsoft Office 2016 Basic Authoring and Testing Guide] provided by the Accessible Electronic Document Community of Practice (AED COP)
 
 Revised: {Date}
 
