@@ -1,0 +1,17 @@
+= Google Docs Basic Authoring and Testing Guide
+:TOC: auto
+
+Section 508 Accessibility Guidance
+
+== Document Formatting
+
+=== 1. Is the name descriptive, is the file in .docx format, and is the file not protected?
+
+== Text Formatting
+
+== Object Formatting
+
+== Color Formatting
+
+== Miscellaneous
+
