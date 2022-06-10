@@ -5,6 +5,8 @@
 :Revision:  v.20220609
 :TOC: auto
 
+//TODO: add appendix regarding .docx file extension
+
 == Front Matter
 
 Section 508 Accessibility Guidance
@@ -16,7 +18,7 @@ Revised: {Date}
 
 == Document Formatting
 
-=== 1. Is the name descriptive, is the file in .docx format, and is the file not protected?
+=== 1. Is the name descriptive and are accessibility features turned on?
 
 ==== How to test
 
@@ -24,25 +26,17 @@ Revised: {Date}
 Look at the filename in the title bar in Google Docs.
 
 * An example of a non-descriptive file name is “Document1.”
-* An example of a descriptive filename is “MSWord_Checklist.”
-
-TODO: add note regarding .docx file extension
+* An example of a descriptive filename is “Daily_Inventory_Checklist.”
 
 *Test A:*
 Is the filename descriptive and does it identify the document or its purpose?
 If not, the document fails this test.
 
-*Test B:*
-Is the file in “Word Document (.docx)” format?
-If not, the document fails this test.
-
 *Instruction 2:*
-Select the “Review tab>Restrict Editing” and look to see if the “Stop Protection” button appears at the bottom of the “Restrict Editing” pane.
-If the “Restrict Editing” pane shows options 1, 2, and 3, then restricted editing is turned off.
-Document protections limit the ability to test for accessibility and can make portions or the entire document inaccessible.
+Select "Tools>Accessibility" and look to see if all accessibility options are selected. Unselected options limit the ability to test for accessibility and can make portions or the entire document inaccessible. 
 
 *Test C:*
-Does the “Restrict Editing” pane show options 1, 2, and 3?
+Are all accessibility options selected?
 If not, the document fails this test.
 
 ==== How to author for accessibility
