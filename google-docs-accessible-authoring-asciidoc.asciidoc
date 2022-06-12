@@ -64,32 +64,42 @@ To add a descriptive filename:
 ==== How to test
 
 *Instruction:*
-Click "View > Show outline". The document outline will 
-Open the “Navigation pane (Ctrl+F)” and select the “Headings” tab.
+Click "View > Show outline". The outline panel will open on the left.
 
+NOTE: If "Show outline" is selected and the outline panel is not visible, click the outline icon.
+ 
 *Test A:*
-Do the headings in the “Navigation pane” mirror the headings you see in the document?
+Do the headings in the outline panel mirror the headings you see in the document?
 If not, the document fails this test.
 
 *Test B:*
-Do the headings you see in the “Navigation pane” match the visual outline of your document (i.e. the same hierarchy)?
+Do the headings you see in the outline panel match the visual outline of your document (i.e. is the hierarchy the same)?
 If not, the document fails this test.
 
 ==== How to author for accessibility
 
 Headings organize content and make finding information easier.
-Assistive technology cannot infer meaning if you just format the text (such as increased font size, bold, or underlined text).
-Heading styles create a structure that assistive technology can quickly access and aid document navigation based on the heading levels.
-Select “Home tab>Styles” (or “Ctrl+Alt+Shift+S” to open the “Styles pane”) and apply heading styles to the headings in your document.
+Assistive technology cannot infer meaning if you format your text (such as increased font size, bold, or underlined text) to create the _appearance_ of styles and headings.
+Heading styles create a hierarchy, or structure, allowing assistive technology to quickly access and aid document navigation based on the heading levels.
 
-You can:
+To apply heading styles to the headings in your document:
 
-* Select the heading style you want and then type your heading, or
-* Type your heading, place your cursor anywhere within the heading, and then select the heading style you want to use.
+* With your cursor on the heading text, select the appropriate heading level from the Styles menu located in the toolbar.
 
-If you have different heading levels (such as chapter, article, section, topic, etc.), then you must use a different style for each heading type. You can modify styles to create the look and feel you want in your document.
+[TIP]
+===============================
+
+You may also create headings using keyboard shortcuts. For example, use: 
+
+* "Ctrl+Alt+1" to create a heading level 1
+* "Ctrl+Alt+2" to create a heading level 2
+* "Ctrl+Alt+3" to create a heading level 3, etc.
+
+===============================
 
 
+If you have different heading levels (such as chapter, article, section, topic, etc.), then you must use a different heading style for each heading type. 
+You can modify styles to create the look and feel you want in your document.
 
 === 3. Are lists formatted correctly?
 
