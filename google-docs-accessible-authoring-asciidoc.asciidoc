@@ -40,7 +40,7 @@ If not, the document fails this test.
 *Instruction 2:*
 Select "Tools > Accessibility" and look to see if all accessibility options are selected. Unselected options limit the ability to test for accessibility and can make portions or the entire document inaccessible. 
 
-*Test C:*
+*Test B:*
 Are all accessibility options selected?
 If not, the document fails this test.
 
