@@ -103,6 +103,23 @@ You can modify styles to create the look and feel you want in your document.
 
 === 3. Are lists formatted correctly?
 
+==== How to test
+
+*Instruction:* Place your cursor on a list item. Click the ellipses (`...`) to open the "More" menu. Notice the available list types.
+
+*Test:* Is one of the three list types (checklist, bulleted, or numbered) selected? If not, the document fails this test.
+
+This test must be completed for each list in your document.
+
+==== How to author for accessibility
+
+Lists organize and structure content. Assistive technology users cannot infer meaning if you just format with tabs, a dash, or a number. Using built-in list features applies the formatting that assistive technology needs to both identify and present lists to users with disabilities.
+
+To use the built-in list types:
+
+    • Select the appropriate list type and then type your list item, or
+    • Type and select your list items, and then select the appropriate list type.
+
 === 4. Are columns of content formatted correctly?
 
 === 5. Are layout tables formatted correctly?
