@@ -113,7 +113,9 @@ This test must be completed for each list in your document.
 
 ==== How to author for accessibility
 
-Lists organize and structure content. Assistive technology users cannot infer meaning if you just format with tabs, a dash, or a number. Using built-in list features applies the formatting that assistive technology needs to both identify and present lists to users with disabilities.
+Lists organize and structure content.
+Assistive technology users cannot infer meaning if you just format with tabs, a dash, or a number.
+Using built-in list features applies the formatting that assistive technology needs to both identify and present lists to users with disabilities.
 
 To use the built-in list types:
 
