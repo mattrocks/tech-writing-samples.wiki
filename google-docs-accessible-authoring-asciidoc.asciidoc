@@ -124,32 +124,84 @@ To use the built-in list types:
 
 === 4. Are columns of content formatted correctly?
 
+==== How to test
+
+==== How to author for accessiblity
+
 === 5. Are layout tables formatted correctly?
+
+==== How to test
+
+==== How to author for accessiblity
 
 === 6. Is text formatted for the intended language?
 
+==== How to test
+
+==== How to author for accessiblity
+
 === 7. Are link names descriptive?
+
+==== How to test
+
+==== How to author for accessiblity
 
 == Object Formatting
 
 === 8. Is vital information in headers, footers, and watermarks duplicated in the document?
 
+==== How to test
+
+==== How to author for accessiblity
+
 === 9. Did you use built-in features to create data tables?
+
+==== How to test
+
+==== How to author for accessiblity
 
 === 10. Do images and other objects have alternative text?
 
+==== How to test
+
+==== How to author for accessiblity
+
 === 11. Are images, objects, and text boxes in line with the text?
+
+==== How to test
+
+==== How to author for accessiblity
 
 == Color Formatting
 
 === 12. Are colors and other visual characteristics that convey information also described in with text?
 
+==== How to test
+
+==== How to author for accessiblity
+
 === 13. Is the contrast ratio between text and background sufficient?
+
+==== How to test
+
+==== How to author for accessiblity
 
 == Miscellaneous
 
 === 14. Are there corresponding descriptions of your embedded files and are they accurate?
 
+==== How to test
+
+==== How to author for accessiblity
+
 === 15. Did you avoid forms while using MS Word 2016?
 
+==== How to test
+
+==== How to author for accessiblity
+
 === 16. Did you exclude flashing objects?
+
+==== How to test
+
+==== How to author for accessiblity
