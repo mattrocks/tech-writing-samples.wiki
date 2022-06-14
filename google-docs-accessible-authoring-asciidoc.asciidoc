@@ -129,7 +129,7 @@ To use the built-in list types:
 NOTE: If content does not appear in columns, you do not need to perform this test.
 
 *Instruction:* Place your cursor on content that appears to be formatted in columns (similar to how a newspaper article will span multiple columns). 
-On the menu bar, click "Format > Columns" 
+On the menu bar, click "Format > Columns". 
 
 *Test:* Does the selected column layout match the visual layout of the content?
 If not, the document fails this test.
