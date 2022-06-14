@@ -105,7 +105,7 @@ You can modify styles to create the look and feel you want in your document.
 
 ==== How to test
 
-*Instruction:* Place your cursor on a list item. Click the ellipses (`...`) to open the "More" menu. Notice the available list types.
+*Instruction:* Place your cursor on a list item. On the menu bar, click the ellipses (`...`) to open the "More" menu. Notice the available list types.
 
 *Test:* Is one of the three list types (checklist, bulleted, or numbered) selected? If not, the document fails this test.
 
@@ -126,7 +126,19 @@ To use the built-in list types:
 
 ==== How to test
 
+NOTE: If content does not appear in columns, you do not need to perform this test.
+
+*Instruction:* Place your cursor on content that appears to be formatted in columns (similar to how a newspaper article will span multiple columns). 
+On the menu bar, click "Format > Columns" 
+
+*Test:* Does the selected column layout match the visual layout of the content?
+If not, the document fails this test.
+
 ==== How to author for accessiblity
+
+Screen readers and assistive technology cannot read information in the correct reading order when using tabs or spaces to separate content into columns.
+
+To create columns in your document, click "Format > Columns" and select a column layout.
 
 === 5. Are layout tables formatted correctly?
 
