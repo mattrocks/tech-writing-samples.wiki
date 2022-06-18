@@ -146,7 +146,7 @@ To create columns in your document, click "Format > Columns" and select a column
 
 *Instruction:* Layout tables arrange content on the page.
 Place your cursor on the first cell of your layout table.
-Use your “Tab” key to navigate through the table.
+Use your `Tab` key to navigate through the table.
 
 NOTE: If content does not appear in tables, you do not need to perform this test.
 
