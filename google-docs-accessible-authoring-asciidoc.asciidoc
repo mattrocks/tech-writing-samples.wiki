@@ -144,7 +144,23 @@ To create columns in your document, click "Format > Columns" and select a column
 
 ==== How to test
 
+*Instruction:* Layout tables arrange content on the page.
+Place your cursor on the first cell of your layout table.
+Use your “Tab” key to navigate through the table.
+
+NOTE: If content does not appear in tables, you do not need to perform this test.
+
+*Test:* Does the tab order match the visual layout?
+If not, the document fails this test.
+
 ==== How to author for accessiblity
+
+Layout Tables create a structure that screen readers and assistive technology can use to read information in the correct order (left to right then top to bottom).
+
+To create a table:
+1. Select “Insert > Table”
+2. Select the desired number of columns and rows.
+
 
 === 6. Is text formatted for the intended language?
 
