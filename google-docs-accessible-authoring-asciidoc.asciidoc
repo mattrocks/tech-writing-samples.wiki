@@ -158,6 +158,7 @@ If not, the document fails this test.
 Layout Tables create a structure that screen readers and assistive technology can use to read information in the correct order (left to right then top to bottom).
 
 To create a table:
+
 1. Select “Insert > Table”
 2. Select the desired number of columns and rows.
 
