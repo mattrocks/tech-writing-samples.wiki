@@ -5,7 +5,11 @@
 :Revision:  v.20220609
 :TOC: auto
 
-//TODO: add appendix regarding .docx file extension
+
+== TODO
+
+* [ ] add appendix regarding .docx file extension
+* [ ] appendix re: formatting language 
 
 == Front Matter
 
