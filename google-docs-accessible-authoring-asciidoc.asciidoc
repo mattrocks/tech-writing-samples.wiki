@@ -169,9 +169,22 @@ To create a table:
 
 === 6. Is text formatted for the intended language?
 
+NOTE: This section deviates from the original AED COP document due to differences between Microsoft Word and Google Docs.
+
 ==== How to test
 
+*Instruction:* Select "File > Language" and note the language indicated by a checkmark.  
+
+*Test:* Does the selected language match the predominant language of the text? If not, the document fails this test.
+
 ==== How to author for accessiblity
+
+Assistive technology cannot infer the correct pronunciation from just text, so the document must be formatted in the correct language.
+
+To set the language of a Google Doc:
+
+1. Select "File > Language."
+2. Choose the language that matches the predominant language of the text.
 
 === 7. Are link names descriptive?
 
